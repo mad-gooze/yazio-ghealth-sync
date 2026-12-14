@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YAZIO Health Sync</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;color:#222}h1{font-size:1.6rem}a{color:#0b57d0}footer{margin-top:3rem;font-size:.9rem;color:#666}</style></head><body>
+<h1>YAZIO Health Sync</h1>
+<p>YAZIO Health Sync is a small open-source, self-hosted tool that copies the meals you log in your own <a href="https://www.yazio.com/">YAZIO</a> food diary into your own Google Health account as nutrition records.</p>
+<p>You run it yourself, on your own computer or server, with your own YAZIO login and your own Google OAuth client. There is no hosted service: the developer never receives your diary, your Google data or your credentials.</p>
+<h2>What it does</h2>
+<ul>
+<li>Reads today's and recent days' entries from your YAZIO diary.</li>
+<li>Writes each meal item to Google Health as a nutrition record, using only the <code>googlehealth.nutrition.writeonly</code> scope.</li>
+<li>Updates or deletes only the records it created itself when you change the diary.</li>
+</ul>
+<p>Setup instructions and the full source code are on <a href="https://github.com/mad-gooze/yazio-ghealth-sync">GitHub</a> under the MIT license.</p>
+<p>YAZIO Health Sync is not affiliated with YAZIO or Google.</p>
+<p>Contact: <a href="mailto:mad.gooze@gmail.com">mad.gooze@gmail.com</a></p>
+<footer><a href="./">YAZIO Health Sync</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="https://github.com/mad-gooze/yazio-ghealth-sync">Source code</a></footer></body></html>

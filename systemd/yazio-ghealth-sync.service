@@ -1,0 +1,11 @@
+[Unit]
+Description=Sync YAZIO nutrition to Google Health
+Requires=docker.service
+Wants=network-online.target
+After=docker.service network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/docker run --rm --init --name yazio-ghealth-sync --read-only --cap-drop ALL --security-opt no-new-privileges --memory 256m --pids-limit 64 --mount type=bind,src=/opt/yazio-ghealth-sync/.env,dst=/app/.env,readonly --mount type=bind,src=/opt/yazio-ghealth-sync/.data,dst=/app/.data yazio-ghealth-sync:current
+TimeoutStartSec=15min
+ExecStopPost=-/usr/bin/docker rm -f yazio-ghealth-sync
